@@ -106,7 +106,7 @@ They make sure IntelliJ knows how to build, compile, and run your project correc
 
 ---
 
-## **6. Submission Checklist**
+## **4. Submission Checklist**
 
 ✅ IntelliJ IDEA installed and working  
 ✅ JDK 21 or higher configured  
