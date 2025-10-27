@@ -15,6 +15,8 @@ Here you will find links, contact details, and course materials.
 
 **Moshe Ofer**
 📧 [[mosheofer1@gmail.com](mailto:mosheofer1@gmail.com)](mailto:mosheofer1@gmail.com)
+**Herut Sterman**
+📧 [[herutst@ariel.ac.il](mailto:herutst@ariel.ac.il)](mailto:herutst@ariel.ac.il)
 
 ---
 
