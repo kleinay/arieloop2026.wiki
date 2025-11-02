@@ -83,7 +83,7 @@ The `intersectionWith(Line other)` method is a bit complicated.
 You can find some hints about how to calculate the intersection between two line segments [here](http://www.mathopenref.com/coordintersection.html).
 
 ### Testing your code
-You can perform some sanity-checks for your code using our provided [GeometryTester](code/ass2/GeometryTester.java) class.
+You can perform some sanity-checks for your code using our provided [GeometryTester](https://github.com/kleinay/arieloop2026/blob/main/code/ass1/GeometryTester.java) class.
 
 ### What to submit?
 
