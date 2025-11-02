@@ -64,7 +64,7 @@ So `A.class`, along with the `.class` files of any class it uses, should be in t
 #### So what should I run?
 
 Taken together, in your assignments you should compile and run with the following commands 
-(assuming you are in the assignment's *root directory*, you have [biuoop-1.4.jar](code/biuoop-1.4.jar) in `libs` directory, 
+(assuming you are in the assignment's *root directory*, you have [biuoop-1.4.jar](https://github.com/kleinay/arieloop2026/blob/main/code/biuoop-1.4.jar) in `libs` directory, 
 and all `.java` files are in `src`):
 ```bash 
 > javac -d bin -cp "libs/biuoop-1.4.jar:src" src/*.java
