@@ -144,9 +144,9 @@ you should add the JAR through IntelliJ:
 4. Click the “+” (Add) button and choose **“Java”**.
 5. Browse to where your `biuoop-1.4.jar` file is located.
 -  (It’s best to keep it in a folder like `libs/` inside your project.)
-7. Select it and click **OK**.
-8. Then click **Apply** and **OK** to close the window.
-9. Go to the top menu → **Build** → **Rebuild Project**.
+6. Select it and click **OK**.
+7. Then click **Apply** and **OK** to close the window.
+8. Go to the top menu → **Build** → **Rebuild Project**.
 
 Alternatively compile and run the code using:
 ```bash
