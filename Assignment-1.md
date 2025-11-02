@@ -134,7 +134,7 @@ as well as classes from the `java.util` and `java.awt` packages
 which are part of the java runtime environment (and are always available).
 
 The `GUI`, `DrawSurface` and `Sleeper` classes belong to the `biuoop` package, 
-which are defined in the [biuoop-1.4.jar](code/biuoop-1.4.jar) file. In order to use this code, 
+which are defined in the [biuoop-1.4.jar](https://github.com/kleinay/arieloop2026/blob/main/code/biuoop-1.4.jar?raw=true) file. In order to use this code, 
 java needs to know where to look for it. 
 After you download the `biuoop-1.4.jar` file and put it in `libs` directory,
 you should add the JAR through IntelliJ:
