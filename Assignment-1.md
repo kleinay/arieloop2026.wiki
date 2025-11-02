@@ -128,7 +128,7 @@ public class SimpleGuiExample {
   }
 }
 ```
-This code is using [packages](UsingPackages). 
+This code is using [packages](https://github.com/kleinay/arieloop2026/wiki/Using-Packages). 
 In particular, it is using the `biuoop` package which we provide, 
 as well as classes from the `java.util` and `java.awt` packages 
 which are part of the java runtime environment (and are always available).
