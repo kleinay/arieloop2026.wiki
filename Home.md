@@ -7,7 +7,11 @@ Here you will find links, contact details, and course materials.
 
 ## **👩‍🏫 Lecturers**
 
-* *(Details will be updated soon)*
+**Ayal Klein**
+📧 [[ayalk@ariel.ac.il](mailto:ayalk@ariel.ac.il)](mailto:ayalk@ariel.ac.il)
+
+**Or Haim Anidjar**
+📧 [[orhaim@ariel.ac.il](mailto:orhaim@ariel.ac.il)](mailto:orhaim@ariel.ac.il)
 
 ---
 
@@ -23,8 +27,10 @@ Here you will find links, contact details, and course materials.
 
 ## **📚 Course Links**
 
-* [[Course Syllabus]()]()
+* [Course Syllabus](https://docs.google.com/document/d/1cgLJSpKZpCntEs8BcUoDl9NJWBOs_N0E/edit)
+* [Course Moodle website](https://moodlearn.ariel.ac.il/course/view.php?id=124482)
 
 ---
 
+> Notice the assignments and related material at the right Wiki panel.
 > Check this wiki regularly for updates, assignments, and submission instructions.
