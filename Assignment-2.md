@@ -417,7 +417,7 @@ Create a class file called `Ass2Game` with a main method that does the following
 * The blocks should be arranged in a pattern following the image below. The exact sizes and colors are not important, but choose reasonable sizes and make each row a different color.
 * You should have tall or wide blocks at the borders of the screen so that the ball never travels outside of the screen.
 
-![ass3game](images/arkanoid-ass2.png)
+![ass3game](https://github.com/kleinay/arieloop2026/blob/main/images/arkanoid-ass2.png)
 
 ## What to submit:
 
