@@ -286,7 +286,7 @@ the ScoreTrackingListener).
 
 We would like to display the scores at the top of the screen, similar to the following screenshot:
 
-![score](ass5/score.png)
+![score](https://github.com/kleinay/arieloop2026/blob/main/images/score.png)
 
 Displaying a score is achieved by creating a sprite called `ScoreIndicator` which will be in charge of displaying the current score. The ScoreIndicator will hold a reference to the scores counter, and will be added to the game as a sprite positioned at the top of the screen.
 
