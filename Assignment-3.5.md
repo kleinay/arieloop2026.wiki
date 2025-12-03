@@ -1,4 +1,4 @@
-# Assignment 3.5 -- Python Programming
+# Assignment 3.5 - Python Programming
 
 This assignment includes 4 tasks. 
 
