@@ -431,7 +431,7 @@ java Ass4Game 1 3 2 1 9 1 bla 3 4 3
 ```
 will run a game with the levels 1, 3, 2, 1, 1, 3, 4, 3.
 
-Your game should behave similarly to the following example: [ass4example.jar](ass6/ass4example.jar). 
+Your game should behave similarly to the following example: [ass4example.jar](https://github.com/kleinay/arieloop2026/tree/main/code/ass4example.jar). 
 In order to run the example, download it to your computer, and then type (at the console) `java -jar ass4example.jar`.
 
 The countdown before each turn should start from 3 and last for 2 seconds.
