@@ -278,13 +278,13 @@ public interface LevelInformation {
 Create 4 classes implementing the LevelInformation interface. The classes should correspond
 to the following layouts (notice also the level names displayed at the top):
 
-![Level 1](images/level1.png)
+![Level 1](https://github.com/kleinay/arieloop2026/blob/main/images/level1.png)
 
-![Level 2](images/level2.png)
+![Level 2](https://github.com/kleinay/arieloop2026/blob/main/images/level2.png)
 
-![Level 3](images/level3.png)
+![Level 3](https://github.com/kleinay/arieloop2026/blob/main/images/level3.png)
 
-![Level 4](images/level4.png)
+![Level 4](https://github.com/kleinay/arieloop2026/blob/main/images/level4.png)
 
 Note that in the first layout ("Direct Hit") we expect the ball to fly directly to the single block and destroy it.
 
@@ -444,7 +444,7 @@ do so!
 
 ## What to submit
 
-You need to submit a file called `ass6.zip` containing all the classes and interfaces described above. 
+You need to submit a file called `ass4.zip` containing all the classes and interfaces described above. 
 
 
 ## Clarifications and expected questions
