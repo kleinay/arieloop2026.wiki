@@ -9,7 +9,7 @@ For consistency reasons, we recommend using `800 x 600` as the size of the scree
 We will be adding the following capabilities:
 
 * A little rest - a "pause" screen.
-* Bonus section: A "3... 2... 1... Go" screen.
+* Extera section: A "3... 2... 1... Go" screen.
 * Supporting multiple levels.
 * End screen - "Game Over" or "You win"
 
@@ -187,10 +187,9 @@ public class Game ... {
 In the game, when we identify the key `p` being pressed, we start running the PauseScreen animation instead of the Game one. The Game animation will resume as soon as we will return from the PauseScreen animation.
 
 Make sure your game works and supports pausing and resuming.
-### *Bonus Feature*: 3... 2... 1... (GO)
+### *Extera Feature*: 3... 2... 1... (GO)
 
-This section is not mandatory. If you choose to implement it, and implement it correctly, you will gain **12 points bonus**. 
-
+This section is not mandatory.
 At the beginning of a level (you currently have only one, but soon you will implement more), 
 we would like to have a few seconds of wait before the game starts. The feature we will add now is an on-screen countdown from 3 to 1, which will show up at the beginning of each turn. 
 Only after the countdown reaches zero, things will start moving and we will start with the game play.
@@ -292,8 +291,6 @@ Backgrounds: You are allowed to create plain backgrounds, containing nothing mor
 However, you can also paint more complex figures using the basic draw commands, 
 similar to the backgrounds you can see in the pictures.
 
-If you choose to draw your backgrounds to look pretty - for example, so that they look similar to the pictures above - 
-you can earn **up to 8 points bonus** (2 per level).
 Note that this would be subjectively judged by the testers, and no appeals could be presented regarding this judgement. 
 
 *Note:* you are not allowed to use the `drawImage()` method for drawing the backgrounds.
