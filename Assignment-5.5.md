@@ -101,7 +101,7 @@ BBBB  BBB
 
 ### 4. Update Level Parameters
 
-In the extended level, update the following field.
+In the extended level, update the following field:
 
 `num_blocks`
 
